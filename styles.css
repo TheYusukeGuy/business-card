@@ -1,0 +1,46 @@
+body {
+    margin: 20px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.avatar {
+    width: 150px;
+    border: 2px solid #C8AB79;
+    border-radius: 10px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    text-shadow: 2px 2px 25px;
+    background: #A58450;
+    color: #24231B;
+    border: 10px solid #C8AB79;
+    border-radius: 20px;
+}
+
+.hovered:hover {
+    color: aqua;
+}
+
+@keyframes rotate {
+    0% {transform: rotate(0deg);}
+    100% {transform: rotate(360deg);}
+    
+}
+@keyframes rotateop {
+    0% {transform: rotate(0deg);}
+    100% {transform: rotate(-360deg);}
+    
+}
+
+.rotateme {
+    animation: rotate 5s;
+}
+.rotatemeop {
+    animation: rotateop 5s;
+}
